@@ -1,0 +1,17 @@
+[
+  {
+    "area": "patient-portal",
+    "team": "Portal Platform",
+    "escalationChannel": "#help-portal-platform"
+  },
+  {
+    "area": "scheduling",
+    "team": "Care Access Engineering",
+    "escalationChannel": "#help-care-access"
+  },
+  {
+    "area": "billing",
+    "team": "Revenue Cycle Operations",
+    "escalationChannel": "#help-revenue-cycle"
+  }
+]

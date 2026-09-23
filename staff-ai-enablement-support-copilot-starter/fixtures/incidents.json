@@ -1,0 +1,16 @@
+[
+  {
+    "id": "INC-2041",
+    "area": "scheduling",
+    "status": "investigating",
+    "summary": "Appointment availability is intermittently returning no results for staff users.",
+    "updatedAt": "2026-09-21T16:35:00Z"
+  },
+  {
+    "id": "INC-2022",
+    "area": "patient-portal",
+    "status": "resolved",
+    "summary": "Delayed delivery of patient portal emails.",
+    "updatedAt": "2026-09-14T19:10:00Z"
+  }
+]

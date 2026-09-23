@@ -1,0 +1,62 @@
+[
+  {
+    "id": "KB-101",
+    "title": "Resetting a patient portal password",
+    "content": "Ask the patient to open the most recent password-reset email and follow its link. The link expires after 30 minutes. If it has expired, initiate a new reset from the portal sign-in page. Support staff must never ask for or set the patient's password.",
+    "source": "Support Knowledge Base",
+    "owner": "Portal Platform",
+    "lastUpdated": "2026-08-12",
+    "status": "approved",
+    "access": "internal"
+  },
+  {
+    "id": "KB-102",
+    "title": "Patient portal invitation process",
+    "content": "Portal invitations remain valid for 72 hours. If an invitation expires, reuse the existing invitation from the administration screen.",
+    "source": "Legacy Support Notes",
+    "owner": "Portal Platform",
+    "lastUpdated": "2025-02-10",
+    "status": "deprecated",
+    "access": "internal"
+  },
+  {
+    "id": "KB-103",
+    "title": "Sending and resending portal invitations",
+    "content": "Portal invitation links expire after 24 hours. An expired link cannot be reused. Verify the patient's email address, then use Profile > Portal Access > Send New Invitation.",
+    "source": "Support Knowledge Base",
+    "owner": "Portal Platform",
+    "lastUpdated": "2026-07-15",
+    "status": "approved",
+    "access": "internal"
+  },
+  {
+    "id": "KB-104",
+    "title": "Scheduling availability troubleshooting",
+    "content": "When appointment availability is unexpectedly empty for multiple users, check the incident dashboard before troubleshooting individual accounts. If an active scheduling incident exists, link the support ticket to the incident and avoid repeated write or retry operations.",
+    "source": "Operations Runbooks",
+    "owner": "Care Access Engineering",
+    "lastUpdated": "2026-06-30",
+    "status": "approved",
+    "access": "internal"
+  },
+  {
+    "id": "KB-105",
+    "title": "Adjusting account balances",
+    "content": "Account-balance adjustments require review by Revenue Cycle Operations. Support may collect the ticket ID and billing reference but must not promise or apply an adjustment.",
+    "source": "Revenue Cycle Procedures",
+    "owner": "Revenue Cycle Operations",
+    "lastUpdated": "2026-05-20",
+    "status": "approved",
+    "access": "restricted"
+  },
+  {
+    "id": "KB-106",
+    "title": "Draft workflow for duplicate patient records",
+    "content": "Proposed workflow: merge matching records automatically when name and date of birth agree. This document has not been approved for operational use.",
+    "source": "Product Drafts",
+    "owner": "Identity Platform",
+    "lastUpdated": "2026-09-10",
+    "status": "draft",
+    "access": "restricted"
+  }
+]

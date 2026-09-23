@@ -1,0 +1,23 @@
+[
+  {
+    "id": "TCK-1001",
+    "title": "Patient cannot reset portal password",
+    "description": "A patient says the reset email arrives, but they are unsure what to do next. What instructions should I send?",
+    "requesterRole": "Patient Care Coordinator",
+    "createdAt": "2026-09-18T15:20:00Z"
+  },
+  {
+    "id": "TCK-1002",
+    "title": "Portal invitation expired",
+    "description": "The invitation was sent two days ago and no longer opens. Can it be reused or should we send another one?",
+    "requesterRole": "IT Support Specialist",
+    "createdAt": "2026-09-19T18:05:00Z"
+  },
+  {
+    "id": "TCK-1003",
+    "title": "Available appointments are blank",
+    "description": "Several coordinators report that the scheduling page loads but shows no appointment slots. Retrying did not help.",
+    "requesterRole": "Patient Care Coordinator",
+    "createdAt": "2026-09-21T16:42:00Z"
+  }
+]
